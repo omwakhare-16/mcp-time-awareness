@@ -1,0 +1,20 @@
+[project]
+name = "mcp-time-consiousness"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Om Wakhare", email = "omwakhare0@gmail.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "mcp[cli]>=2.3.0",
+    "tzdata>=2026.6",
+]
+
+[project.scripts]
+mcp-time-consiousness = "mcp_time_consiousness:main"
+
+[build-system]
+requires = ["uv_build>=0.13.15,<0.14.0"]
+build-backend = "uv_build"
